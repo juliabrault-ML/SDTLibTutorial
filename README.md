@@ -11,5 +11,5 @@ Toolboxes Used:
 
 ## Setup Instructions for AAS GNC 2026:
 1. Launch your browser. We recommend using Google Chrome.
-2. Access a temporary license for MATLAB Online here: [link](link). If you do not already have a MathWorks.com account, you will need to make one.
+2. Access a temporary license for MATLAB Online [here](https://www.mathworks.com/licensecenter/classroom/5170552/.). If you do not already have a MathWorks.com account, you will need to make one.
 3. After accessing the trial license, MATLAB will automatically clone this repository into your MATLAB Drive. MATLAB will open a window to confirm it's okay to clone the files from the repository. Click the checkbox next to "I understand...", then click "Save and Open". The workshop files will be automatically loaded into your MATLAB Drive.
